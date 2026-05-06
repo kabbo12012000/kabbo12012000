@@ -1,11 +1,11 @@
 <!-- BANNER -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0C447C&height=200&section=header&text=Kabbo%20Jit%20Deb&fontSize=48&fontColor=E6F1FB&animation=fadeIn&fontAlignY=35&desc=AI%2FML%20Researcher%20%C2%B7%20DTU%20%C2%B7%20ICCR%20Scholar%20%C2%B7%20Delhi%2C%20India&descAlignY=55&descColor=85B7EB&descSize=16" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0C447C&height=200&section=header&text=Kabbo%20Jit%20Deb&fontSize=48&fontColor=E6F1FB&animation=fadeIn&fontAlignY=35&desc=AI%2FML%20Engineer%20%C2%B7%20Deep%20Learning%20%C2%B7%20Generative%20AI%20%C2%B7%20DTU%20%C2%B7%20ICCR%20Scholar&descAlignY=55&descColor=85B7EB&descSize=16" />
 </div>
 
 <!-- TYPING ANIMATION -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=3000&pause=1000&color=185FA5&center=true&vCenter=true&multiline=true&width=700&height=60&lines=Deep+Learning+Researcher+%7C+Clinical+AI+%7C+Generative+AI+Builder;3+Publications+%7C+91%25%2B+Accuracy+%7C+97.22%25+AUC+%7C+96.2%25+Detection" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=3000&pause=1000&color=185FA5&center=true&vCenter=true&multiline=true&width=700&height=60&lines=AI%2FML+Engineer+%7C+Deep+Learning+%7C+Generative+AI+%7C+MLOps;3+Publications+%7C+91%25%2B+Accuracy+%7C+97.22%25+AUC+%7C+96.2%25+Detection" />
 </div>
 
 <!-- CONNECT BADGES -->
@@ -24,18 +24,9 @@
 
 ## 🧠 About Me
 
-```python
-kabbo = {
-    "role"       : "AI/ML Researcher & Final-year IT student @ DTU",
-    "scholarship": "ICCR Undergraduate (Government of India)",
-    "research"   : ["Deep Learning", "Computer Vision", "Generative AI", "Steganography"],
-    "thesis"     : "FAMT-based Skin Lesion Classification — 91%+ acc · 97.22% AUC",
-    "publications": 3,
-    "languages"  : ["Bengali (native)", "English (C1)", "Hindi (C1)", "German (A1)"],
-    "goal"       : "Master's in AI/ML → scalable assistive technologies",
-    "location"   : "Delhi, India 🇮🇳  |  From Bangladesh 🇧🇩"
-}
-```
+I am Kabbo Jit Deb, an **AI/ML Engineer** and a final-year IT student at Delhi Technological University, supported by the ICCR Undergraduate Scholarship. My passion lies in leveraging **Deep Learning**, **Computer Vision**, and **Generative AI** to build innovative and scalable assistive technologies. My research focuses on practical applications, including my thesis on FAMT-based Skin Lesion Classification, which achieved **91%+ accuracy** and **97.22% AUC**.
+
+I am driven by the goal of pursuing a Master's in AI/ML to further my expertise in creating impactful AI solutions. Currently based in Delhi, India 🇮🇳, I bring a strong analytical mindset and a commitment to advancing the field of artificial intelligence.
 
 ---
 
@@ -75,27 +66,28 @@ kabbo = {
 
 <div align="center">
 
-[![FAMT Skin Lesion](https://github-readme-stats.vercel.app/api/pin/?username=kabbo12012000&repo=famt-skin-lesion&theme=default&hide_border=true)](https://github.com/kabbo12012000/famt-skin-lesion)
+[![MentalHealthAI](https://github-readme-stats.vercel.app/api/pin/?username=kabbo12012000&repo=MentalHealthAI&theme=default&hide_border=true)](https://github.com/kabbo12012000/MentalHealthAI)
 &nbsp;&nbsp;
-[![AI Psych Friend](https://github-readme-stats.vercel.app/api/pin/?username=kabbo12012000&repo=ai-psych-friend&theme=default&hide_border=true)](https://github.com/kabbo12012000/ai-psych-friend)
+![Thesis](https://img.shields.io/badge/FAMT%20Skin%20Lesion%20Classifier-🔬%20Thesis%20In%20Progress-185FA5?style=for-the-badge)
 
 </div>
 
-### 🩺 FAMT-based Skin Lesion Classification
-> Deep learning framework for automated dermatological diagnosis
+### 🩺 FAMT-based Skin Lesion Classification *(Thesis — Coming Soon)*
+> Developing a robust deep learning framework for automated dermatological diagnosis, aiming to enhance healthcare accessibility through scalable AI.
 
-- **91%+ classification accuracy** and **97.22% AUC** on skin cancer detection
-- FAMT architecture for robust multi-class lesion recognition
-- Bridging clinical diagnostics with scalable AI for healthcare accessibility
+- Achieved **91%+ classification accuracy** and **97.22% AUC** in skin cancer detection.
+- Implemented a novel FAMT architecture for robust multi-class lesion recognition.
+- Bridging clinical diagnostics with cutting-edge AI for improved patient outcomes.
+- 🔬 *Repo will be made public upon thesis submission*
 
 `PyTorch` `Computer Vision` `CNNs` `Data Augmentation` `ISIC Dataset`
 
 ### 🧠 AI Psychological Friend
-> Multi-agent chatbot for psychological support
+> Engineered a multi-agent chatbot designed to provide empathetic and context-aware psychological support.
 
-- LangChain + LangGraph multi-agent orchestration
-- RAG with ChromaDB/Pinecone for context-aware knowledge retrieval
-- Deployed as REST API via FastAPI + Docker containerization
+- Utilized **LangChain** and **LangGraph** for sophisticated multi-agent orchestration.
+- Integrated **RAG (Retrieval-Augmented Generation)** with ChromaDB/Pinecone for context-aware knowledge retrieval, ensuring relevant and accurate responses.
+- Deployed as a scalable REST API via **FastAPI** with **Docker** containerization for efficient deployment and management.
 
 `LangChain` `LangGraph` `RAG` `FastAPI` `Docker` `OpenAI API`
 
@@ -103,7 +95,7 @@ kabbo = {
 
 ## 🛠️ Tech Stack
 
-**Machine Learning & Deep Learning**
+### **Machine Learning & Deep Learning**
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
@@ -112,7 +104,7 @@ kabbo = {
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 
-**LLMs, NLP & Generative AI**
+### **LLMs, NLP & Generative AI**
 
 ![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
@@ -121,7 +113,7 @@ kabbo = {
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B6B?style=flat-square&logoColor=white)
 ![LlamaIndex](https://img.shields.io/badge/LlamaIndex-7C3AED?style=flat-square&logoColor=white)
 
-**Deployment & MLOps**
+### **Deployment & MLOps**
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
@@ -130,7 +122,7 @@ kabbo = {
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 
-**Design & HCI**
+### **Design & HCI**
 
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 ![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square&logo=adobe-photoshop&logoColor=white)
